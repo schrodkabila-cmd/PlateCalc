@@ -1,0 +1,37 @@
+# venv / Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Model weights (too large for GitHub)
+*.pt
+
+# Dataset (too large for GitHub)
+data/FoodSeg103/
+data/labels_raw/
+data/yolo_dataset/
+
+# Training runs (too large for GitHub — include selectively)
+runs/segment/train/
+runs/segment/train-2/
+runs/segment/train-3/
+runs/segment/predict/
+runs/segment/predict-*/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+_verify_coverage.py
